@@ -1,16 +1,20 @@
 First of all, clone the DDalphaAMG repository locally:
 
+```console
 git clone https://github.com/Gustavroot/DDalphaAMG.git
+```
 
 This package runs through the use of MPI. There are multiple implementations of MPI, and one
 option is OpenMPI. To install OpenMPI do e.g.:
 
+```console
 wget https://download.open-mpi.org/release/open-mpi/v1.10/openmpi-1.10.7.tar.gz
 tar -xvzf openmpi-1.10.7.tar.gz
 cd openmpi-1.10.7/
 ./configure --prefix=$DIR_USED_FOR_INSTALLATIONS/openmpi/ --with-cuda
 make -j 8 all
 make install
+```
 
 But notice: we are passing here the --with-cuda flag, which will look for an installation of CUDA at
 /usr/local/cuda/ (to add more specific flags in your OpenMPI+CUDA installation, please read [this link](https://www.open-mpi.org/faq/?category=buildcuda)). Make sure you have CUDA installed before
