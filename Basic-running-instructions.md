@@ -34,17 +34,23 @@ usage.
 
 Finally, specify through the following environment variable the location of the CUDA lib:
 
+```console
 export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/cuda/lib64"
+```
 
 -------------------------------------
 
 After setting up everything as specified above, the compilation of DDalphaAMG goes as follows:
 
+```console
 make -f Makefile -j 8 wilson
+```
 
 and to run an example configuration inversion:
 
+```console
 . run -i sample_devel.ini
+```
 
 which will run the configuration located (from the cloning of DDalphaAMG) at conf/ of size 8^4
 i.e. conf/8x8x8x8b6.0000id3n1.
@@ -54,10 +60,12 @@ i.e. conf/8x8x8x8b6.0000id3n1.
 WARNING: if CUDA's compiler (nvcc) is not available, this library won't be able to be compiled, because
 (as you can see in the Makefile) the whole linkage process is done through nvcc. The linkage:
 
+```console
 dd_alpha_amg : $(OBJ) $(OBJ_CUDA)
 	$(NVCC) --compiler-options='$(OPT_VERSION_FLAGS)' $(NVCC_EXTRA_COMP_FLAGS) $(LIMEH) -o $@ $(OBJ) $(OBJ_CUDA) $(H5LIB) $(LIMELIB) -lm
 
 dd_alpha_amg_db : $(OBJDB) $(OBJ_CUDADB)
 	$(NVCC) -g --compiler-options='$(DEBUG_VERSION_FLAGS)' $(NVCC_EXTRA_COMP_FLAGS) $(LIMEH) -o $@ $(OBJDB) $(OBJ_CUDADB) $(H5LIB) $(LIMELIB) -lm
+```
 
 will have to be changed to use mpicc instead of nvcc, in case of not having CUDA installed.
