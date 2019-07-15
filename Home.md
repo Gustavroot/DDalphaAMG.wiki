@@ -1,1 +1,1 @@
-Documentation for test, develop and use DDalphaAMG.
+Documentation for tests, development and use DDalphaAMG.
