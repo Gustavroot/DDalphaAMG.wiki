@@ -41,6 +41,27 @@ export PATH=/home/USER/installs/openmpi/bin/:$PATH
 
 -------------------------------------
 
+## Small detour: gcc
+
+Due to some fixes still pending, we will restrict here to using gcc-4.8.5. To install it (see [here](https://gcc.gnu.org/wiki/InstallingGCC) for explanations and more precise instructions):
+
+```console
+mkdir ~/installs/gcc/
+cd ~/installs/gcc/
+wget https://ftp.gnu.org/gnu/gcc/gcc-4.8.5/gcc-4.8.5.tar.gz
+tar -xvzf gcc-4.8.5.tar.gz
+cd gcc-4.8.5/
+./contrib/download_prerequisites
+cd ..
+mkdir objdir
+cd objdir/
+$PWD/../gcc-4.8.5/configure --prefix=/home/USER/installs/gcc/ --enable-languages=c
+make -j N
+make install
+```
+
+-------------------------------------
+
 Once we have CUDA and OpenMPI installed, then it is time to change the Makefile to our specific
 needs. For this, go to the Makefile in the main directory of your local clone of DDalphaAMG, and then
 change the following variables (giving examples here according to our specific installation):
