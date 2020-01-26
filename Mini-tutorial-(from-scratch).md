@@ -20,7 +20,5 @@ If working in a cluster for which you did not configure its interface, then look
 
 If you are in the situation of using a cluster you did not configure, then consult your system administrator (or the documentation of said cluster) on how to load a module containing an MPI implementation (**remember**, it has to be CUDA-aware!).
 
-
-
-
+If you are using either your own laptop or a computer system simpler than a cluster (for example, a single node with 2 or 3 or 4 GPUs), then the following will be useful for you: we will describe next how to set-up a combined CUDA+MPI arrangement.
 
