@@ -12,7 +12,9 @@ Most likely, the last line above (i.e. `make -j 8`) will throw multiple errors. 
 
 ## make: mpicc: Command not found
 
-If this error is present, it is most likely due to MPI not being installed. If working in a cluster for which you did not configure its interface, then look for either OpenMPI, MVAPICH or any other implementation of MPI. **IMPORTANT**: the MPI implementation to use here has to be **CUDA-aware**.
+If this error is present, it is most likely due to MPI not being installed or loaded.
+
+If working in a cluster for which you did not configure its interface, then look for either OpenMPI, MVAPICH or any other implementation of MPI, and load the one of your choice (we use OpenMPI). **IMPORTANT**: the MPI implementation to use here has to be **CUDA-aware**.
 
 
 
