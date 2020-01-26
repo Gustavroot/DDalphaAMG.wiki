@@ -36,7 +36,7 @@ To make both CUDA and MPI available for execution, set the following two environ
 
 ```console
 export PATH=/usr/local/cuda/bin/:$PATH
-export PATH=/home/ramirez/installs/openmpi/bin/:$PATH
+export PATH=/home/USER/installs/openmpi/bin/:$PATH
 ```
 
 -------------------------------------
@@ -46,14 +46,11 @@ needs. For this, go to the Makefile in the main directory of your local clone of
 change the following variables (giving examples here according to our specific installation):
 
 ```console
-CC=
-MPI_INCLUDE
-MPI_LIB
-NVCC
-CUDA_INCLUDE
-CUDA_LIB
+MPI_INCLUDE = /home/USER/installs/openmpi/include/
+MPI_LIB = /home/USER/installs/openmpi/lib64/
+CUDA_INCLUDE = /usr/local/cuda/include/
+CUDA_LIB = /usr/local/cuda/lib64/
 ```
-
 
 to the values corresponding to your local installations.
 
