@@ -24,11 +24,13 @@ If you are using either your own laptop or a computer system simpler than a clus
 
 1. check that you have CUDA installed. If you have a local system administrator, ask for an installation of CUDA to your system. If not, then check [here](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) for a thorough guide on how to install CUDA from scratch (that installation of CUDA will modify driver-level code, therefore you will need sudo capabilities; if you don't have them, then contact the person that does for a full installation of CUDA to your system). From hereon, we will assume that you have CUDA installed and accessible at CUDA_PATH=/usr/local/cuda/ .
 
-2. now, we need an implementation of MPI installed. For this (we are using OpenMPI here):
+2. now, we need an implementation of MPI installed. Note that we are not using sudo here, i.e. this is a local-user installation. For this (we are using OpenMPI here):
 
    * download the OpenMPI code. Check [this link](https://www.open-mpi.org/software/ompi/) for the latest version. Look for the **current stable release** and download your preferred compression format. In our case: `mkdir ~/installs/; mkdir ~/installs/openmpi/; cd ~/installs/openmpi/; wget https://download.open-mpi.org/release/open-mpi/v4.0/openmpi-4.0.3rc1.tar.gz;`
    * extract: `tar -xvzf openmpi-4.0.3rc1.tar.gz; cd openmpi-4.0.3rc1/;`
-   * **this is the most relevant part to link MPI and CUDA**: `./configure --prefix=/home/USER/installs/openmpi/ --with-cuda` (not that we expressed the value assigned to --prefix as an absolute path and not a relative one)
+   * **this is the most relevant part to link MPI and CUDA**: `./configure --prefix=/home/USER/installs/openmpi/ --with-cuda`. Note that we expressed the value assigned to --prefix as an absolute path and not a relative one. Also, in the output of this execution, check for **CUDA support** (it should say **yes**).
+   * compile: `make -j N all`
+   * install: `make install`
 
 
 
