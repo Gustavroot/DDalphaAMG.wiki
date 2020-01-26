@@ -20,5 +20,13 @@ If working in a cluster for which you did not configure its interface, then look
 
 If you are in the situation of using a cluster you did not configure, then consult your system administrator (or the documentation of said cluster) on how to load a module containing an MPI implementation (**remember**, it has to be CUDA-aware!).
 
-If you are using either your own laptop or a computer system simpler than a cluster (for example, a single node with 2 or 3 or 4 GPUs), then the following will be useful for you: we will describe next how to set-up a combined CUDA+MPI arrangement.
+If you are using either your own laptop or a computer system simpler than a cluster (for example, a single node with 2 or 3 or 4 GPUs), then the following will be useful for you: we will describe next how to set-up a combined CUDA+MPI arrangement. Let us do this in a few simple steps:
+
+1. check that you have CUDA installed. If you have a local system administrator, ask for an installation of CUDA to your system. If not, then check [here](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) for a thorough guide on how to install CUDA from scratch (that installation of CUDA will modify driver-level code, therefore you will need sudo capabilities; if you don't have them, then contact the person that does for a full installation of CUDA to your system). From hereon, we will assume that you have CUDA installed and accessible at CUDA_PATH=/usr/local/cuda/ .
+
+2. 
+
+
+
+
 
