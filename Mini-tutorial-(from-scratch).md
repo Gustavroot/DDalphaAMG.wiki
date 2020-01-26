@@ -32,6 +32,13 @@ If you are using either your own laptop or a computer system simpler than a clus
    * compile: `make -j N all`
    * install: `make install`
 
+To make both CUDA and MPI available for execution, set the following two environment variables (preferably, put these two lines in your `.bashr` file):
+
+```console
+export PATH=/usr/local/cuda/bin/:$PATH
+export PATH=/home/ramirez/installs/openmpi/bin/:$PATH
+```
+
 -------------------------------------
 
 Once we have CUDA and OpenMPI installed, then it is time to change the Makefile to our specific
