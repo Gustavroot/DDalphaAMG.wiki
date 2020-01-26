@@ -81,11 +81,11 @@ F.
 
 F.
 
-## USING THE LIBRARY (as in `main.c` & `main.h`)
+## WHEN IS IT CONVENIENT TO ENABLE THE `-DCUDA_OPT` FLAG ?
 
 F.
 
-## WHEN IS IT CONVENIENT TO ENABLE THE `-DCUDA_OPT` FLAG ?
+## USING THE LIBRARY (as in `main.c` & `main.h`)
 
 F.
 
