@@ -10,7 +10,7 @@ where we have chosen here **N=8** for the amount of jobs to run simultaneously (
 
 Most likely, the last line above (i.e. `make -j 8`) will throw multiple errors. We start now fixing those.
 
-# make: mpicc: Command not found
+## make: mpicc: Command not found
 
 f
 
