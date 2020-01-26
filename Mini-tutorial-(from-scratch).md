@@ -69,6 +69,8 @@ simply remove the flag -DCUDA_OPT to turn-off GPU usage completely, then compile
 run, which will run only on CPU; to enable GPU usage again, add the -DCUDA_OPT flag, compile again
 and then run, this will use both CPU and GPU)
 
+NOTE: this section is incomplete. Currently, although functional (and well-performing), the code with GPU additions is not fully portable. The "environment" on which it is known to work is: gcc-4.8.5, openmpi-1.10.6, nvcc-9.0.176, gcc-std=gnu11.
+
 -------------------------------------
 
 # RUNNING
