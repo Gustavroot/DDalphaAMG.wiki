@@ -6,7 +6,7 @@ cd DDalphaAMG/
 make -j 8
 ```
 
-where we have chosen here N=8 for the amount of jobs to run simultaneously (i.e. this will be a parallel compilation, which will be much faster than just running <make>).
+where we have chosen here N=8 for the amount of jobs to run simultaneously (i.e. this will be a parallel compilation, which will be much faster than just running **make**).
 
 
 
