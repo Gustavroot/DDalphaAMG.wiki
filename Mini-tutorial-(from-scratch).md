@@ -75,28 +75,34 @@ and then run, this will use both CPU and GPU)
 
 ## RUNNING
 
-F.
+See last bit of https://github.com/Gustavroot/DDalphaAMG/wiki/Basic-running-instructions . Run (live) an example for the case 16^4, with and without GPUs.
 
 ## INPUT PARAMETERS
 
-F.
+Thorough explanation on what the different parameters in the .ini file mean. Take sample_devel_16to4.ini as an example.
 
-## EXECUTION-TIME EXAMPLES
+## EXECUTION-TIME EXAMPLES (AND THE RECENTLY-ENABLE OPENMP+CUDA FEATURES)
 
-F.
+Time measurements for multiple situations:
 
-## WHEN IS IT CONVENIENT TO ENABLE THE `-DCUDA_OPT` FLAG ?
+1. 16^4 lattice, 2 processes, with and without GPUs. Switch to using more than 1 OpenMP threads, nr_threads={1,2,4}
+2. 32^4 (same combinations as in point 1)
 
-F.
+## WHEN DOES IT MAKE SENSE TO ENABLE THE `-DCUDA_OPT` FLAG ?
+
+Thorough explanation as of how it is not always convenient to enable GPU usage. For example, with a blade with 128 cores and only 2 GPUs, doesn't make much sense. But with a blade with 20 cores and 4 (or 8) GPUs, it will make sense.
 
 ## USING THE LIBRARY (as in `main.c` & `main.h`)
 
-F.
+Explain the main calls in main.c and main.h
 
 ## FUNDAMENTAL GPU-TODOs
 
-F.
+1. Comparison against QUDA
+2. Tests in Juelich machines
+3. Creation of Bash scripts that automate everything (installation, setup, tests, etc.)
+4. add the other ones I have in my calendar ...
 
 ## WHAT IMPROVEMENTS ON DDalphaAMG ARE COMING (SOON) ?
 
-F.
+Check Gantt for this ..
