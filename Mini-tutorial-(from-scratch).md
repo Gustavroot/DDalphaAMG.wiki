@@ -32,6 +32,23 @@ If you are using either your own laptop or a computer system simpler than a clus
    * compile: `make -j N all`
    * install: `make install`
 
+-------------------------------------
+
+Once we have CUDA and OpenMPI installed, then it is time to change the Makefile to our specific
+needs. For this, go to the Makefile in the main directory of your local clone of DDalphaAMG, and then
+change the following variables (giving examples here according to our specific installation):
+
+```console
+CC=
+MPI_INCLUDE
+MPI_LIB
+NVCC
+CUDA_INCLUDE
+CUDA_LIB
+```
+
+
+to the values corresponding to your local installations.
 
 
 
