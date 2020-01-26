@@ -85,6 +85,7 @@ Thorough explanation on what the different parameters in the .ini file mean. Tak
 
 Time measurements for multiple situations:
 
+0. display a plot from Matthias' thesis (on how DDalphaAMG compares to Luescher's solver)
 1. 16^4 lattice, 2 processes, with and without GPUs. Switch to using more than 1 OpenMP threads, nr_threads={1,2,4}
 2. 32^4 (same combinations as in point 1)
 
