@@ -81,7 +81,7 @@ See last bit of https://github.com/Gustavroot/DDalphaAMG/wiki/Basic-running-inst
 
 Thorough explanation on what the different parameters in the .ini file mean. Take sample_devel_16to4.ini as an example.
 
-## EXECUTION-TIME EXAMPLES (AND THE RECENTLY-ENABLE OPENMP+CUDA FEATURES)
+## EXECUTION-TIME EXAMPLES (AND THE RECENTLY-ENABLED OPENMP+CUDA FEATURES)
 
 Time measurements for multiple situations:
 
