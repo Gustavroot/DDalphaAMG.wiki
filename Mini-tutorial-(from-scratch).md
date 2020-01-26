@@ -45,7 +45,7 @@ export PATH=/home/USER/installs/openmpi/bin/:$PATH
 
 Once we have CUDA and OpenMPI installed, then it is time to change the Makefile to our specific
 needs. For this, go to the Makefile in the main directory of your local clone of DDalphaAMG, and then
-change the following variables (giving examples here according to our specific installation):
+change the following variables (we are giving examples here according to our specific installation):
 
 ```console
 MPI_INCLUDE = /home/USER/installs/openmpi/include/
