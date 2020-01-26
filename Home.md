@@ -1,6 +1,8 @@
+Documentation for tests, development and use DDalphaAMG.
+
 &nbsp;
 
-[Documentation for tests, development and use DDalphaAMG.](https://github.com/Gustavroot/DDalphaAMG/wiki/Mini-tutorial-(from-scratch))
+[Mini-tutorial (from scratch)](https://github.com/Gustavroot/DDalphaAMG/wiki/Mini-tutorial-(from-scratch))
 
 &nbsp;
 
