@@ -1,4 +1,4 @@
-# INSTALLATION AND SETUP
+## INSTALLATION AND SETUP
 
 The first step is to log-in to the computer you will be using for running DDalphaAMG. Once there, chose a directory (or create a new one) to host the whole code. Then, from that directory, execute:
 
@@ -73,26 +73,26 @@ and then run, this will use both CPU and GPU)
 
 -------------------------------------
 
-# RUNNING
+## RUNNING
 
 F.
 
-# INPUT PARAMETERS
+## INPUT PARAMETERS
 
 F.
 
-# USING THE LIBRARY (as in `main.c` & `main.h`)
+## USING THE LIBRARY (as in `main.c` & `main.h`)
 
 F.
 
-# WHEN IS IT CONVENIENT TO ENABLE THE `-DCUDA_OPT` FLAG ?
+## WHEN IS IT CONVENIENT TO ENABLE THE `-DCUDA_OPT` FLAG ?
 
 F.
 
-# FUNDAMENTAL GPU-TODOs
+## FUNDAMENTAL GPU-TODOs
 
 F.
 
-# WHAT IMPROVEMENTS ON DDalphaAMG ARE COMING (SOON) ?
+## WHAT IMPROVEMENTS ON DDalphaAMG ARE COMING (SOON) ?
 
 F.
