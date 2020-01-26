@@ -41,7 +41,7 @@ export PATH=/usr/local/cuda/bin/:$PATH
 export PATH=/home/USER/installs/openmpi/bin/:$PATH
 ```
 
-Finally, specify through the following environment variable the location of the CUDA lib (in case the CUDA installations are not very clean):
+Finally, specify through the following environment variable the location of the CUDA lib (in case the CUDA installations are not very clean; this can also be set in your `.bashrc`):
 
 ```console
 export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/cuda/lib64"
