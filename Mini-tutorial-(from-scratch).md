@@ -14,8 +14,11 @@ Most likely, the last line above (i.e. `make -j 8`) will throw multiple errors. 
 
 If this error is present, it is most likely due to MPI not being installed or loaded.
 
-If working in a cluster for which you did not configure its interface, then look for either OpenMPI, MVAPICH or any other implementation of MPI, and load the one of your choice (we use OpenMPI). **IMPORTANT**: the MPI implementation to use here has to be **CUDA-aware**.
+If working in a cluster for which you did not configure its interface, then look for either OpenMPI, MVAPICH or any other implementation of MPI, and load the one of your choice (we use OpenMPI).
 
+**IMPORTANT**: the MPI implementation to use here has to be **CUDA-aware**.
+
+If you are in the situation of using a cluster you did not configure, then consult your system administrator (or the documentation of said cluster) on how to load a module containing an MPI implementation (**remember**, it has to be CUDA-aware!).
 
 
 
