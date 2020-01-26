@@ -26,7 +26,7 @@ If you are using either your own laptop or a computer system simpler than a clus
 
 2. now, we need an implementation of MPI installed. For this (we are using OpenMPI here):
 
-   * download the OpenMPI code. Check [this link](https://www.open-mpi.org/software/ompi/) for the latest version. 
+   * download the OpenMPI code. Check [this link](https://www.open-mpi.org/software/ompi/) for the latest version. Look for the **current stable release** and download your preferred compression format. In our case: `mkdir ~/installs/; mkdir ~/installs/openmpi/; cd ~/installs/openmpi/; wget https://download.open-mpi.org/release/open-mpi/v4.0/openmpi-4.0.3rc1.tar.gz;`.
 
 
 
