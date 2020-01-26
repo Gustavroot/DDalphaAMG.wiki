@@ -28,18 +28,7 @@ CC, MPI_INCLUDE, MPI_LIB, NVCC, CUDA_INCLUDE, CUDA_LIB
 
 to the values corresponding to your local installations.
 
-Change now, still in the Makefile, the variable NVCC_EXTRA_COMP_FLAGS to the corresponding compute
-capability of your GPU. For the variable COMMON_FLAGS, remove the flag -DCUDA_OPT in case no GPU
-usage. (when comparing CPU vs GPU performances, a simple way to run both from the same code is to
-simply remove the flag -DCUDA_OPT to turn-off GPU usage completely, then compile again and then
-run, which will run only on CPU; to enable GPU usage again, add the -DCUDA_OPT flag, compile again
-and then run, this will use both CPU and GPU)
 
-Finally, specify through the following environment variable the location of the CUDA lib:
-
-```console
-export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:/usr/local/cuda/lib64"
-```
 
 -------------------------------------
 
