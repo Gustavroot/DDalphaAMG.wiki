@@ -24,9 +24,9 @@ If you are using either your own laptop or a computer system simpler than a clus
 
 1. check that you have CUDA installed. If you have a local system administrator, ask for an installation of CUDA to your system. If not, then check [here](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) for a thorough guide on how to install CUDA from scratch (that installation of CUDA will modify driver-level code, therefore you will need sudo capabilities; if you don't have them, then contact the person that does for a full installation of CUDA to your system). From hereon, we will assume that you have CUDA installed and accessible at CUDA_PATH=/usr/local/cuda/ .
 
-2. now, we need an implementation of MPI installed. For this:
+2. now, we need an implementation of MPI installed. For this (we are using OpenMPI here):
 
-   * f
+   * download the OpenMPI code. Check [this link](https://www.open-mpi.org/software/ompi/) for the latest version. 
 
 
 
