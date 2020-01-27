@@ -145,7 +145,7 @@ We can also perform tests by fixing the number of OpenMP threads to 1, and chang
 Lattice=32^4, nr_gpus=2
 
 **CPU**
-nr_mpi_procs= 4, SAP ~ 00.00 s, WHOLE ~ 00.00 s
+nr_mpi_procs= 4, SAP ~ 21.02 s, WHOLE ~ 54.67 s
 nr_mpi_procs= 8, SAP ~ 10.96 s, WHOLE ~ 21.20 s
 nr_mpi_procs=16, SAP ~ 06.80 s, WHOLE ~ 09.04 s
 
@@ -167,11 +167,15 @@ Take for example that you choose to use 2 GPUs per node, with a 32^4 local latti
 speedup = 42.0993 / 17.27 = 2.44
 ```
 
+and in that situation, we are using the most out of those 2 GPUs.
+
+Along the same line, if there is for example a node with 4 GPUs, then using 4 or 8 associated MPI processes might make sense.
+
+In general, it makes sense to enable `-DCUDA_OPT` as long as the smoother at the finest level takes a considerable amount of time compared to the rest of the solve.
+
 **DOESN'T**
 
-On the other hand, if you chose to use 
-
-<Thorough explanation as of how it is not always convenient to enable GPU usage. For example, with a blade with 128 cores and only 2 GPUs, doesn't make much sense. But with a blade with 20 cores and 4 (or 8) GPUs, it will make sense.>
+If your hardware consists for example of a blade with 128 cores (say, 256 with hyperthreading) and only 2 GPUs, then it will most likely be a waste of energy and compute time to try and boost your computation with DDalphaAMG+GPU.
 
 ## USING THE LIBRARY (as in `main.c` & `main.h`)
 
