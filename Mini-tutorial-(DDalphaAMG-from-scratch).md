@@ -90,10 +90,27 @@ and to run an example of an inversion (note the dot at the beginning of the line
 which will run the configuration located (from the cloning of DDalphaAMG) at conf/ of size 8^4
 i.e. conf/8x8x8x8b6.0000id3n1.
 
+-------------------------------------
+
 ```console
 **LIVE RUN OF EXAMPLE HERE**
 
-See last bit of https://github.com/Gustavroot/DDalphaAMG/wiki/Basic-running-instructions . Run (live) an example for the case 16^4, with and without GPUs.
+TURN-OFF -DCUDA_OPT
+
+1. set "number of openmp threads: 1" ------> . run -i sample_devel_16to4.ini
+   ( times ~ SAP=2.189 s, "WHOLE"=2.81 s )
+2. set "number of openmp threads: 2" ------> . run -i sample_devel_16to4.ini
+   ( times ~ SAP=1.614 s, "WHOLE"=2.3659 s )
+
+TURN-ON -DCUDA_OPT
+
+1. set "number of openmp threads: 1" ------> . run -i sample_devel_16to4.ini
+   ( times ~ SAP=0.167 s, "WHOLE"=2.6107 s )
+2. set "number of openmp threads: 2" ------> . run -i sample_devel_16to4.ini
+   ( times ~ SAP=0.199 s, "WHOLE"=1.1015 s )
+
+and **NOTE** that in the last case, the coarsest solve consumes ~ 45% of the whole solve.
+
 ```
 
 ## INPUT PARAMETERS
