@@ -128,20 +128,36 @@ On top of that MPI+OpenMP+SSE high-performing version of DDalphaAMG, the so-far-
 Lattice=32^4, nr_gpus=2, nr_procs=2
 
 **CPU**
-nr_threads=1, SAP ~ 39.72 s, WHOLE ~ 42.10 s
-nr_threads=2, SAP ~ 29.43 s, WHOLE ~ 32.21 s
-nr_threads=4, SAP ~ 30.76 s, WHOLE ~ 33.57
+nr_threads= 1, SAP ~ 39.72 s, WHOLE ~ 42.10 s
+nr_threads= 2, SAP ~ 29.43 s, WHOLE ~ 32.21 s
+nr_threads= 4, SAP ~ 30.76 s, WHOLE ~ 33.57 s
 
 **GPU**
-nr_threads=1, SAP ~ 01.78 s, WHOLE ~ 17.27 s
-nr_threads=2, SAP ~ 01.73 s, WHOLE ~ 13.07 s
-nr_threads=4, SAP ~ 01.83 s, WHOLE ~ 13.46 s
-nr_threads=8, SAP ~ 02.04 s, WHOLE ~ 13.89 s
+nr_threads= 1, SAP ~ 01.78 s, WHOLE ~ 17.27 s
+nr_threads= 2, SAP ~ 01.73 s, WHOLE ~ 13.07 s
+nr_threads= 4, SAP ~ 01.83 s, WHOLE ~ 13.46 s
+nr_threads= 8, SAP ~ 02.04 s, WHOLE ~ 13.89 s
+```
+
+We can also perform tests by fixing the number of OpenMP threads to 1, and changing the number of MPI processes:
+
+```console
+Lattice=32^4, nr_gpus=2
+
+**CPU**
+nr_mpi_procs= 4, SAP ~ 0.0, WHOLE ~ 0.0
+nr_mpi_procs= 8, SAP ~ , WHOLE ~ 0.0
+nr_mpi_procs=16, SAP ~ 6.80 s, WHOLE ~ 9.04 s
+
+**GPU**
+nr_mpi_procs= 4, SAP ~ 1.90 s, WHOLE ~ 9.70 s
+nr_mpi_procs= 8, SAP ~ 2.23 s, WHOLE ~ 8.07 s
+nr_mpi_procs=16, SAP ~ 2.93 s, WHOLE ~ 5.73 s
 ```
 
 ## WHEN DOES IT MAKE SENSE TO ENABLE THE `-DCUDA_OPT` FLAG ?
 
-The following examples are based on the above 32^4 lattice.
+The following examples are based on the above 32^4 lattice times.
 
 **DOES**
 
