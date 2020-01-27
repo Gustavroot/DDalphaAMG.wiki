@@ -109,7 +109,8 @@ TURN-ON -DCUDA_OPT
 2. set "number of openmp threads: 2" ------> . run -i sample_devel_16to4.ini
    ( times ~ SAP=0.199 s, "WHOLE"=1.1015 s )
 
-and **NOTE** that in the last case, the coarsest solve consumes ~ 45% of the whole solve.
+and **NOTE** that in the last case, the coarsest solve consumes ~ 45% of
+the whole solve.
 
 ```
 
