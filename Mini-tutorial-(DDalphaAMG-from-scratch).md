@@ -182,13 +182,11 @@ What if we tune this parameter?
 ```console
 iter= 1, SAP ~ 02.20 s, WHOLE ~ 36.52 s
 iter= 3, SAP ~ 01.77 s, WHOLE ~ 20.86 s
-iter= 5, SAP ~ 00.00 s, WHOLE ~ 00.00 s
 iter=10, SAP ~ 01.81 s, WHOLE ~ 06.37 s
-iter=12, SAP ~ 00.00 s, WHOLE ~ 00.00 s
-iter=15, SAP ~ 00.00 s, WHOLE ~ 00.00 s
+iter=15, SAP ~ 02.10 s, WHOLE ~ 05.50 s
 ```
 
-and with this tuning, we bring the speedup from  ~2.4 up to ~6.6.
+and with this tuning, we bring the speedup from  ~2.4 up to ~7.65.
 
 Some further tuning possibilities:
 
