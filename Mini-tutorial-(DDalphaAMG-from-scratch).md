@@ -183,10 +183,17 @@ What if we tune this parameter?
 iter= 1, SAP ~ 02.20 s, WHOLE ~ 36.52 s
 iter= 3, SAP ~ 01.77 s, WHOLE ~ 20.86 s
 iter= 5, SAP ~ 00.00 s, WHOLE ~ 00.00 s
-iter=10, SAP ~ 00.00 s, WHOLE ~ 00.00 s
+iter=10, SAP ~ 01.81 s, WHOLE ~ 06.37 s
 iter=12, SAP ~ 00.00 s, WHOLE ~ 00.00 s
 iter=15, SAP ~ 00.00 s, WHOLE ~ 00.00 s
 ```
+
+and with this tuning, we bring the speedup from  ~2.4 up to ~6.6.
+
+Some further tuning possibilities:
+
+ - having tuned the smoother changes the algorithmic setup, which implies that for example some parameters of the K-Cycle have to be re-tuned
+ - due to the different way in which cache behaves in the case of GPUs (vs CPUs), a tuning of the block-size might bring further speedups
 
 ## WHEN DOES IT MAKE SENSE TO ENABLE THE `-DCUDA_OPT` FLAG ?
 
