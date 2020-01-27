@@ -238,10 +238,13 @@ Explain the main calls in main.c and main.h
 3. creation of Bash scripts that automate everything (installation, setup, tests, etc.).
 4. use of pinned memory and (Domain Decomposition) pipelining.
 5. switch to half precision for the smoother.
-6. further tuning.
-7. others ...
+6. GPU threads tuning (we have the option, internally, of changing the number of GPU threads in charge of each lattice site).
+7. "traditional" GPU tuning (number of CUDA threads per CUDA block, etc.).
+8. further tuning.
+9. others ...
 
 ## WHAT OTHER IMPROVEMENTS ON DDalphaAMG ARE COMING (SOON) ?
 
 1. coarsest-level GMRES: pipelining, deflation, GPU usage, etc.
 2. port prolongation, restriction and intermediate-level smoothers to use GPUs ... ?
+3. others ...
