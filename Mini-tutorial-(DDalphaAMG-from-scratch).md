@@ -118,7 +118,7 @@ the whole solve.
 
 ## INPUT PARAMETERS
 
-Thorough explanation on what the different parameters in the .ini file mean. Take sample_devel_16to4.ini as an example.
+Explain what the different parameters in the .ini file mean. Take sample_devel_16to4.ini as an example.
 
 ## EXECUTION-TIME EXAMPLES (AND THE RECENTLY-ENABLED OPENMP+CUDA FEATURE)
 
