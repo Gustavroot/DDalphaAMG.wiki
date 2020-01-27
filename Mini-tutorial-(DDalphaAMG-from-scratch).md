@@ -157,6 +157,37 @@ nr_mpi_procs= 8, SAP ~ 02.23 s, WHOLE ~ 08.07 s
 nr_mpi_procs=16, SAP ~ 02.93 s, WHOLE ~ 05.73 s
 ```
 
+## TUNING THE SMOOTHER
+
+From the execution times above, a fair comparison is:
+
+```console
+Lattice=32^4, nr_gpus=2, nr_procs=2
+
+**CPU**
+nr_threads= 1, SAP ~ 39.72 s, WHOLE ~ 42.10 s
+
+**GPU**
+nr_threads= 1, SAP ~ 01.78 s, WHOLE ~ 17.27 s
+```
+
+Now, for the input parameters of this solve, we have set:
+
+```console
+d0 post smooth iter: 3
+```
+
+What if we tune this parameter?
+
+```console
+iter= 1, SAP ~ 00.00 s, WHOLE ~ 00.00 s
+iter= 3, SAP ~ 00.00 s, WHOLE ~ 00.00 s
+iter= 5, SAP ~ 00.00 s, WHOLE ~ 00.00 s
+iter=10, SAP ~ 00.00 s, WHOLE ~ 00.00 s
+iter=12, SAP ~ 00.00 s, WHOLE ~ 00.00 s
+iter=15, SAP ~ 00.00 s, WHOLE ~ 00.00 s
+```
+
 ## WHEN DOES IT MAKE SENSE TO ENABLE THE `-DCUDA_OPT` FLAG ?
 
 The following examples are based on the above 32^4 lattice times.
