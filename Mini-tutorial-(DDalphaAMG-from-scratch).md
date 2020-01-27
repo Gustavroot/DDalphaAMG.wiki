@@ -75,6 +75,23 @@ and then run, this will use both CPU and GPU)
 
 ## RUNNING
 
+After setting up everything as specified above, the compilation of DDalphaAMG goes as follows:
+
+```console
+make -f Makefile -j N wilson
+```
+
+and to run an example of an inversion (note the dot at the beginning of the line):
+
+```console
+. run -i sample_devel.ini
+```
+
+which will run the configuration located (from the cloning of DDalphaAMG) at conf/ of size 8^4
+i.e. conf/8x8x8x8b6.0000id3n1.
+
+<LIVE RUN OF EXAMPLE HERE>
+
 See last bit of https://github.com/Gustavroot/DDalphaAMG/wiki/Basic-running-instructions . Run (live) an example for the case 16^4, with and without GPUs.
 
 ## INPUT PARAMETERS
