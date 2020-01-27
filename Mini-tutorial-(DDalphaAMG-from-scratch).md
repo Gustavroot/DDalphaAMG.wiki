@@ -186,7 +186,7 @@ iter=10, SAP ~ 01.81 s, WHOLE ~ 06.37 s
 iter=15, SAP ~ 02.10 s, WHOLE ~ 05.50 s
 ```
 
-and with this tuning, we bring the speedup from  ~2.4 up to ~7.65.
+and with this tuning, we bring the speedup from  ~2.4 up to ~7.65. The reason for this improvement is simple: the smoother GPU-computations are surrounded by sending and retrieving data to-from the GPUs, and sending/receiving is expensive (and algorithmically useless), therefore we increase the intensity of computations by increasing the number of post-smoothing iterations, which doesn't increase the smoothing time too much, but reduces the number of iterations of the outer FGMRES.
 
 Some further tuning possibilities:
 
