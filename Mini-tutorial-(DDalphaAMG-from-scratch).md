@@ -145,14 +145,14 @@ We can also perform tests by fixing the number of OpenMP threads to 1, and chang
 Lattice=32^4, nr_gpus=2
 
 **CPU**
-nr_mpi_procs= 4, SAP ~ 0.0, WHOLE ~ 0.0
-nr_mpi_procs= 8, SAP ~ , WHOLE ~ 0.0
-nr_mpi_procs=16, SAP ~ 6.80 s, WHOLE ~ 9.04 s
+nr_mpi_procs= 4, SAP ~ 00.00 s, WHOLE ~ 00.00 s
+nr_mpi_procs= 8, SAP ~ 10.96 s, WHOLE ~ 21.20 s
+nr_mpi_procs=16, SAP ~ 06.80 s, WHOLE ~ 09.04 s
 
 **GPU**
-nr_mpi_procs= 4, SAP ~ 1.90 s, WHOLE ~ 9.70 s
-nr_mpi_procs= 8, SAP ~ 2.23 s, WHOLE ~ 8.07 s
-nr_mpi_procs=16, SAP ~ 2.93 s, WHOLE ~ 5.73 s
+nr_mpi_procs= 4, SAP ~ 01.90 s, WHOLE ~ 09.70 s
+nr_mpi_procs= 8, SAP ~ 02.23 s, WHOLE ~ 08.07 s
+nr_mpi_procs=16, SAP ~ 02.93 s, WHOLE ~ 05.73 s
 ```
 
 ## WHEN DOES IT MAKE SENSE TO ENABLE THE `-DCUDA_OPT` FLAG ?
