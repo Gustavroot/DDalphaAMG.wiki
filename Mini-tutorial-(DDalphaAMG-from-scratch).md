@@ -157,7 +157,7 @@ nr_mpi_procs= 8, SAP ~ 02.23 s, WHOLE ~ 08.07 s
 nr_mpi_procs=16, SAP ~ 02.93 s, WHOLE ~ 05.73 s
 ```
 
-## TUNING THE SMOOTHER
+## TUNING (THE SMOOTHER, IN PARTICULAR)
 
 From the execution times above, a fair comparison is:
 
