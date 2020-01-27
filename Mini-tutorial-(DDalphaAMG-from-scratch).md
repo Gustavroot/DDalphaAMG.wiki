@@ -135,8 +135,8 @@ nr_threads=4, SAP ~ 30.76 s, WHOLE ~ 33.57
 **GPU**
 nr_threads=1, SAP ~ 01.78 s, WHOLE ~ 17.27 s
 nr_threads=2, SAP ~ 01.73 s, WHOLE ~ 13.07 s
-nr_threads=4, SA ~ 01.83 s, WHOLE ~ 13.46
-nr_threads=4, SAP ~ 01.83 s, WHOLE ~ 13.46
+nr_threads=4, SAP ~ 01.83 s, WHOLE ~ 13.46 s
+nr_threads=8, SAP ~ 02.04 s, WHOLE ~ 13.89 s
 ```
 
 ## WHEN DOES IT MAKE SENSE TO ENABLE THE `-DCUDA_OPT` FLAG ?
