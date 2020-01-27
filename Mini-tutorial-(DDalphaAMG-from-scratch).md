@@ -198,11 +198,11 @@ Let us run again with 16 MPI processes and 1 OpenMP threads (where `iter` is, ag
 ```console
 
 **CPU**
-iters= 3, SAP ~ 00.00 s, WHOLE ~ 00.00 s
-iters=15, SAP ~ 00.00 s, WHOLE ~ 00.00 s
+iters= 3, WHOLE ~ 09.04 s
+iters=15, WHOLE ~ 13.21 s
 
 **GPU**
-iters=15, SAP ~ 03.90 s, WHOLE ~ 03.64 s
+iters=15, WHOLE ~ 03.64 s
 ```
 
 ## WHEN DOES IT MAKE SENSE TO ENABLE THE `-DCUDA_OPT` FLAG ?
