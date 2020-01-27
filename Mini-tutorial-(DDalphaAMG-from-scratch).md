@@ -95,6 +95,8 @@ i.e. conf/8x8x8x8b6.0000id3n1.
 ```console
 **LIVE RUN OF EXAMPLE HERE**
 
+Lattice = 16^4
+
 TURN-OFF -DCUDA_OPT
 
 1. set "number of openmp threads: 1" ------> . run -i sample_devel_16to4.ini
