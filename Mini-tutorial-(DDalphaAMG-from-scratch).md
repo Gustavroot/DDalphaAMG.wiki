@@ -90,9 +90,11 @@ and to run an example of an inversion (note the dot at the beginning of the line
 which will run the configuration located (from the cloning of DDalphaAMG) at conf/ of size 8^4
 i.e. conf/8x8x8x8b6.0000id3n1.
 
-<LIVE RUN OF EXAMPLE HERE>
+```console
+**LIVE RUN OF EXAMPLE HERE**
 
 See last bit of https://github.com/Gustavroot/DDalphaAMG/wiki/Basic-running-instructions . Run (live) an example for the case 16^4, with and without GPUs.
+```
 
 ## INPUT PARAMETERS
 
