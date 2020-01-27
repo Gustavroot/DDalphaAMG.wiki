@@ -193,6 +193,18 @@ Some further tuning possibilities:
  - having tuned the smoother changes the algorithmic setup, which implies that for example some parameters of the K-Cycle have to be re-tuned
  - due to the different way in which cache behaves in the case of GPUs (vs CPUs), a tuning of the block-size might bring further speedups
 
+Let us run again with 16 MPI processes and 1 OpenMP threads (where `iter` is, again, the number of post-smoothing iterations):
+
+```console
+
+**CPU**
+iters= 3, SAP ~ 00.00 s, WHOLE ~ 00.00 s
+iters=15, SAP ~ 00.00 s, WHOLE ~ 00.00 s
+
+**GPU**
+iters=15, SAP ~ 03.90 s, WHOLE ~ 03.64 s
+```
+
 ## WHEN DOES IT MAKE SENSE TO ENABLE THE `-DCUDA_OPT` FLAG ?
 
 The following examples are based on the above 32^4 lattice times.
