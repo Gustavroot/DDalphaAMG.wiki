@@ -171,7 +171,7 @@ and in that situation, we are using the most out of those 2 GPUs.
 
 Along the same line, if there is for example a node with 4 GPUs, then using 4 or 8 associated MPI processes might make sense.
 
-In general, it makes sense to enable `-DCUDA_OPT` as long as the smoother at the finest level takes a considerable amount of time compared to the rest of the solve.
+In general, it makes sense to enable `-DCUDA_OPT` as long as the smoother at the finest level takes a considerable amount of time compared to the rest of the solve, combined with the possibility to submit jobs to a queueing system that allows you to launch N MPI processes with the same number N of GPUs i.e. a 1-to-1 between GPUs and MPI processes (and perhaps, some further performance could come from launching 2 hyperthreads per MPI process.. compare the lines `nr_threads= 1, SAP ~ 01.78 s, WHOLE ~ 17.27 s` and `nr_threads= 2, SAP ~ 01.78 s, WHOLE ~ 17.27 s` above).
 
 **DOESN'T**
 
