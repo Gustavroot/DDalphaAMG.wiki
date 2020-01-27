@@ -118,7 +118,7 @@ the whole solve.
 
 Thorough explanation on what the different parameters in the .ini file mean. Take sample_devel_16to4.ini as an example.
 
-## EXECUTION-TIME EXAMPLES (AND THE RECENTLY-ENABLED OPENMP+CUDA FEATURES)
+## EXECUTION-TIME EXAMPLES (AND THE RECENTLY-ENABLED OPENMP+CUDA FEATURE)
 
 DDalphaAMG outperforms the Inexact Deflation solver. (show Fig. 8.9 from Matthias Rottmann's thesis; this is with MPI+OpenMP+SSE)
 
@@ -128,19 +128,34 @@ On top of that MPI+OpenMP+SSE high-performing version of DDalphaAMG, the so-far-
 Lattice=32^4, nr_gpus=2, nr_procs=2
 
 **CPU**
-nr_threads=1, SAP ~ 0.0, WHOLE ~ 0.0
-nr_threads=2, SAP ~ 0.0, WHOLE ~ 0.0
-nr_threads=4, SAP ~ 0.0, WHOLE ~ 0.0
+nr_threads=1, SAP ~ 39.72 s, WHOLE ~ 42.10 s
+nr_threads=2, SAP ~ 29.43 s, WHOLE ~ 32.21 s
+nr_threads=4, SAP ~ 30.76 s, WHOLE ~ 33.57
 
 **GPU**
-nr_threads=1, SAP ~ 0.0, WHOLE ~ 0.0
-nr_threads=2, SAP ~ 0.0, WHOLE ~ 0.0
-nr_threads=4, SAP ~ 0.0, WHOLE ~ 0.0
+nr_threads=1, SAP ~ 01.78 s, WHOLE ~ 17.27 s
+nr_threads=2, SAP ~ 01.73 s, WHOLE ~ 13.07 s
+nr_threads=4, SA ~ 01.83 s, WHOLE ~ 13.46
+nr_threads=4, SAP ~ 01.83 s, WHOLE ~ 13.46
 ```
 
 ## WHEN DOES IT MAKE SENSE TO ENABLE THE `-DCUDA_OPT` FLAG ?
 
-Thorough explanation as of how it is not always convenient to enable GPU usage. For example, with a blade with 128 cores and only 2 GPUs, doesn't make much sense. But with a blade with 20 cores and 4 (or 8) GPUs, it will make sense.
+The following examples are based on the above 32^4 lattice.
+
+**DOES**
+
+Take for example that you choose to use 2 GPUs per node, with a 32^4 local lattice, 2 MPI processes and 1 OpenMP thread. Then:
+
+```console
+speedup = 42.0993 / 17.27 = 2.44
+```
+
+**DOESN'T**
+
+On the other hand, if you chose to use 
+
+<Thorough explanation as of how it is not always convenient to enable GPU usage. For example, with a blade with 128 cores and only 2 GPUs, doesn't make much sense. But with a blade with 20 cores and 4 (or 8) GPUs, it will make sense.>
 
 ## USING THE LIBRARY (as in `main.c` & `main.h`)
 
