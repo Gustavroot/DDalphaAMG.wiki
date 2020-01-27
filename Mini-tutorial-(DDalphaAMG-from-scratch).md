@@ -120,11 +120,23 @@ Thorough explanation on what the different parameters in the .ini file mean. Tak
 
 ## EXECUTION-TIME EXAMPLES (AND THE RECENTLY-ENABLED OPENMP+CUDA FEATURES)
 
-Time measurements for multiple situations:
+DDalphaAMG outperforms the Inexact Deflation solver. (show Fig. 8.9 from Matthias Rottmann's thesis; this is with MPI+OpenMP+SSE)
 
-0. display a plot from Matthias' thesis (on how DDalphaAMG compares to Luescher's solver)
-1. 16^4 lattice, 2 processes, with and without GPUs. Switch to using more than 1 OpenMP threads, nr_threads={1,2,4}
-2. 32^4 (same combinations as in point 1)
+On top of that MPI+OpenMP+SSE high-performing version of DDalphaAMG, the so-far-implemented GPU improvements bring a further speedup:
+
+```console
+Lattice=32^4, nr_gpus=2, nr_procs=2
+
+**CPU**
+nr_threads=1, SAP ~ 0.0, WHOLE ~ 0.0
+nr_threads=2, SAP ~ 0.0, WHOLE ~ 0.0
+nr_threads=4, SAP ~ 0.0, WHOLE ~ 0.0
+
+**GPU**
+nr_threads=1, SAP ~ 0.0, WHOLE ~ 0.0
+nr_threads=2, SAP ~ 0.0, WHOLE ~ 0.0
+nr_threads=4, SAP ~ 0.0, WHOLE ~ 0.0
+```
 
 ## WHEN DOES IT MAKE SENSE TO ENABLE THE `-DCUDA_OPT` FLAG ?
 
