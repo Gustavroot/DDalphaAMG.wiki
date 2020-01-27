@@ -233,11 +233,15 @@ Explain the main calls in main.c and main.h
 
 ## FUNDAMENTAL GPU-TODOs
 
-1. Comparison against QUDA
-2. Tests in Juelich machines
-3. Creation of Bash scripts that automate everything (installation, setup, tests, etc.)
-4. add the other ones I have in my calendar ...
+1. comparison against QUDA.
+2. tests in Juelich machines.
+3. creation of Bash scripts that automate everything (installation, setup, tests, etc.).
+4. use of pinned memory and (Domain Decomposition) pipelining.
+5. switch to half precision for the smoother.
+6. further tuning.
+7. others ...
 
-## WHAT IMPROVEMENTS ON DDalphaAMG ARE COMING (SOON) ?
+## WHAT OTHER IMPROVEMENTS ON DDalphaAMG ARE COMING (SOON) ?
 
-Check Gantt for this ..
+1. coarsest-level GMRES: pipelining, deflation, GPU usage, etc.
+2. port prolongation, restriction and intermediate-level smoothers to use GPUs ... ?
