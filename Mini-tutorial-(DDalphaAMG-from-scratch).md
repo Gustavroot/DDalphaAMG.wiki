@@ -184,14 +184,14 @@ What if we tune this parameter?
 Lattice=32^4, nr_gpus=2, nr_procs=2
 
 **CPU**
-iter= 3, SAP ~ 39.72 s, WHOLE ~ 42.10 s
-iter=15, SAP ~ 94.59 s, WHOLE ~ 96.48 s (outer FGMRES iters: 7)
+iter= 3, SAP ~ 39.72 s, WHOLE ~ 42.10 s (outer FGMRES iters: 14)
+iter=15, SAP ~ 94.59 s, WHOLE ~ 96.48 s (outer FGMRES iters:  7)
 
 **GPU**
 iter= 1, SAP ~ 02.20 s, WHOLE ~ 36.52 s
 iter= 3, SAP ~ 01.77 s, WHOLE ~ 20.86 s
 iter=10, SAP ~ 01.81 s, WHOLE ~ 06.37 s
-iter=15, SAP ~ 02.10 s, WHOLE ~ 05.50 s (outer FGMRES iters: 4)
+iter=15, SAP ~ 02.10 s, WHOLE ~ 05.50 s (outer FGMRES iters:  4)
 ```
 
 and with this tuning, we bring the speedup from  ~2.4 up to ~7.65. The reason for this improvement is simple: the smoother GPU-computations are surrounded by sending and retrieving data to-from the GPUs, and sending/receiving is expensive (and algorithmically useless), therefore we increase the intensity of computations by increasing the number of post-smoothing iterations, which doesn't increase the smoothing time too much, but reduces the number of iterations of the outer FGMRES.
