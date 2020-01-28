@@ -183,11 +183,11 @@ What if we tune this parameter?
 ```console
 Lattice=32^4, nr_gpus=2, nr_procs=2
 
-**CPU**
+**CPU** (outer FGMRES iters: 7)
 iter= 3, SAP ~ 39.72 s, WHOLE ~ 42.10 s
 iter=15, SAP ~ 94.59 s, WHOLE ~ 96.48 s
 
-**GPU**
+**GPU** (outer FGMRES iters: 4)
 iter= 1, SAP ~ 02.20 s, WHOLE ~ 36.52 s
 iter= 3, SAP ~ 01.77 s, WHOLE ~ 20.86 s
 iter=10, SAP ~ 01.81 s, WHOLE ~ 06.37 s
