@@ -185,7 +185,7 @@ Lattice=32^4, nr_gpus=2, nr_procs=2
 
 **CPU**
 iter= 3, SAP ~ 39.72 s, WHOLE ~ 42.10 s
-iter=15, SAP ~ 00.00 s, WHOLE ~ 00.00 s
+iter=15, SAP ~ 94.59 s, WHOLE ~ 96.48 s
 
 **GPU**
 iter= 1, SAP ~ 02.20 s, WHOLE ~ 36.52 s
