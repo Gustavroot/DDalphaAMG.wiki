@@ -179,7 +179,15 @@ d0 post smooth iter: 3
 
 What if we tune this parameter?
 
+
 ```console
+Lattice=32^4, nr_gpus=2, nr_procs=2
+
+**CPU**
+iter= 3, SAP ~ 39.72 s, WHOLE ~ 42.10 s
+iter=15, SAP ~ 00.00 s, WHOLE ~ 00.00 s
+
+**GPU**
 iter= 1, SAP ~ 02.20 s, WHOLE ~ 36.52 s
 iter= 3, SAP ~ 01.77 s, WHOLE ~ 20.86 s
 iter=10, SAP ~ 01.81 s, WHOLE ~ 06.37 s
