@@ -171,7 +171,7 @@ nr_threads= 1, SAP ~ 39.72 s, WHOLE ~ 42.10 s
 nr_threads= 1, SAP ~ 01.78 s, WHOLE ~ 17.27 s
 ```
 
-Now, for the input parameters of this solve, we have set:
+Now, from the input parameters of this solve, we have set:
 
 ```console
 d0 post smooth iter: 3
