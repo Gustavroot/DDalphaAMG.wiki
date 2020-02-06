@@ -1,5 +1,22 @@
 ## INSTALLATION AND SETUP
 
+Prior, here are some of our versions:
+
+```console
+ramirez@aicomp03:~> mpicc --version
+gcc (SUSE Linux) 4.8.5
+
+ramirez@aicomp03:~> mpirun --version
+mpirun (Open MPI) 1.10.6
+
+ramirez@aicomp03:~> nvcc --version
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2017 NVIDIA Corporation
+Built on Fri_Sep__1_21:08:03_CDT_2017
+Cuda compilation tools, release 9.0, V9.0.176
+```
+
+
 The first step is to log-in to the computer you will be using for running DDalphaAMG. Once there, chose a directory (or create a new one) to host the whole code. Then, from that directory, execute:
 
 ```console
