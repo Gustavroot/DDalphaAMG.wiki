@@ -1,9 +1,9 @@
 Main sections:
 
- - FGMRES (two types)
+ - FGMRES (three types)
  - restriction (one type)
  - prolongation (one type)
- - smoother (two types)
+ - smoother (three types)
 
 ---------------------------------------
 
