@@ -15,7 +15,7 @@ Smoother ---> finest :
 
 TODO.
 
-- * - * -
+* * * *
 
 FGMRES ---> coarser :
 
@@ -25,7 +25,7 @@ Smoother ---> coarser :
 
 TODO.
 
-- * - * -
+* * * *
 
 FGMRES ---> coarsest :
 
