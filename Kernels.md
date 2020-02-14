@@ -17,7 +17,7 @@ FGMRES ---> finest :
 
 Smoother ---> finest :
 
-TODO.
+(**DONE**) block_d_plus_clover_PRECISION(...) @ dirac_generic.c  
 
 * * * *
 
