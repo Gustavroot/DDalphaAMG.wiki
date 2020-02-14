@@ -10,6 +10,7 @@ Main sections:
 FGMRES ---> finest :
 
 (**TODO**) d_plus_clover_PRECISION(...) @ dirac_generic.c  
+() global_norm_PRECISION(...) @ linalg_generic.c  
 
 Smoother ---> finest :
 
