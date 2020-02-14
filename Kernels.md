@@ -14,7 +14,6 @@ FGMRES ---> finest :
 (**TODO**) trans_PRECISION(...) @ schwarz_generic.c  
 (**TODO**) process_multi_inner_product_MP(...) @ linalg.c  
 (**TODO**) global_norm_MP(...) @ linalg.c  
-(**TODO**) qr_update_PRECISION(...) @ linsolve_generic.c  
 
 Smoother ---> finest :
 
