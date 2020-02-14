@@ -20,6 +20,10 @@ Smoother ---> finest :
 (**DONE**) block_d_plus_clover_PRECISION(...) @ dirac_generic.c  
 (**DONE**) block_PRECISION_boundary_op(...) @ schwarz_generic.c  
 (**DONE**) n_block_PRECISION_boundary_op(...) @ schwarz_generic.c  
+(**DONE**) block_diag_oo_inv_PRECISION(...) @ oddeven_generic.c  
+(**DONE**) block_n_hopping_term_PRECISION(...) @ oddeven_generic.c  
+(**DONE**) block_diag_ee_PRECISION(...) @ oddeven_generic.c  
+(**DONE**) block_hopping_term_PRECISION(...) @ oddeven_generic.c  
 
 * * * *
 
