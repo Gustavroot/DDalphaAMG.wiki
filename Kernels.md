@@ -44,7 +44,7 @@ Smoother ---> coarser :
 
 FGMRES ---> coarsest :
 
-TODO.
+Nothing.
 
 ---------------------------------------
 
