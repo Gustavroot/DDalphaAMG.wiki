@@ -27,15 +27,13 @@ TODO.
 
 Smoother ---> coarser :
 
-TODO.
+(**TODO**) coarse_self_couplings_PRECISION(...) @ coarse_operator_generic.c  
+(**TODO**) coarse_hopp_PRECISION(...) @ coarse_operator_generic.h  
+(**TODO**) coarse_daggered_hopp_PRECISION(...) @ coarse_operator_generic.h  
 
 * * * *
 
 FGMRES ---> coarsest :
-
-TODO.
-
-Smoother ---> coarsest :
 
 TODO.
 
