@@ -18,6 +18,8 @@ FGMRES ---> finest :
 Smoother ---> finest :
 
 (**DONE**) block_d_plus_clover_PRECISION(...) @ dirac_generic.c  
+(**DONE**) block_PRECISION_boundary_op(...) @ schwarz_generic.c  
+(**DONE**) n_block_PRECISION_boundary_op(...) @ schwarz_generic.c  
 
 * * * *
 
@@ -30,6 +32,8 @@ Smoother ---> coarser :
 (**TODO**) coarse_self_couplings_PRECISION(...) @ coarse_operator_generic.c  
 (**TODO**) coarse_hopp_PRECISION(...) @ coarse_operator_generic.h  
 (**TODO**) coarse_daggered_hopp_PRECISION(...) @ coarse_operator_generic.h  
+(**TODO**) coarse_n_hopp_PRECISION(...) @ coarse_operator_generic.h  
+(**TODO**) coarse_n_daggered_hopp_PRECISION(...) @ coarse_operator_generic.h  
 
 * * * *
 
