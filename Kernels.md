@@ -13,6 +13,7 @@ FGMRES ---> finest :
 (**TODO**) global_norm_PRECISION(...) @ linalg_generic.c  
 (**TODO**) trans_PRECISION(...) @ schwarz_generic.c  
 (**TODO**) process_multi_inner_product_MP(...) @ linalg.c  
+(**TODO**) global_norm_MP(...) @ linalg.c  
 
 Smoother ---> finest :
 
