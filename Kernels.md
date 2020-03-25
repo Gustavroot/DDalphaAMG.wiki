@@ -46,6 +46,10 @@ FGMRES ---> coarsest :
 
 Nothing.
 
+Smoother ---> coarsest :
+
+Nothing.
+
 ---------------------------------------
 
 OTHERS:
