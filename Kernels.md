@@ -61,4 +61,6 @@ OTHERS:
 
 In numbers:
 
--- total nr of Kernels: 
+-- total nr of Kernels:     19 (solver) + 2 (others) = 21
+-- nr of completed Kernels: 6
+-- fraction completed:      28.57%
