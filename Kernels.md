@@ -1,3 +1,11 @@
+Immediate kernels to develop:
+
+coarse_apply_schur_complement_PRECISION(...)  
+apply_coarse_operator_PRECISION(...)  
+d_plus_clover_PRECISION(...)  
+
+---------------------------------------
+
 Main sections:
 
  - FGMRES (three types)
@@ -30,7 +38,7 @@ Smoother ---> finest :
 
 FGMRES ---> coarser :
 
-(**TODO**) coarse_diag_oo_inv_PRECISION(...) @ coarse_oddeven_generic.c  
+(**TODO**) coarse_apply_schur_complement_PRECISION(...) @ coarse_oddeven_generic.c  
 
 Smoother ---> coarser :
 
@@ -44,11 +52,11 @@ Smoother ---> coarser :
 
 FGMRES ---> coarsest :
 
-Nothing.
+(**TODO**) apply_coarse_operator_PRECISION(...) @ coarse_operator_generic.c  
 
 Smoother ---> coarsest :
 
-Nothing.
+Non-existent.
 
 ---------------------------------------
 
@@ -61,6 +69,6 @@ OTHERS:
 
 In numbers:
 
--- total nr of Kernels:     19 (solver) + 2 (others) = 21  
+-- total nr of Kernels:     20 (solver) + 2 (others) = 22  
 -- nr of completed Kernels: 7  
--- fraction completed:      33.3%  
+-- fraction completed:      31.8%  
